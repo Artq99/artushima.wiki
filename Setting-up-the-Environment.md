@@ -53,3 +53,29 @@ If everything has been set up correctly, the output should be:
 ```
 
 The backend application can be now tested with Postman.
+
+## Setting up the frontend
+
+Before we can run the frontend app, we have to go to the `artushima-web` subdirectory and run the following command:
+
+```bash
+$ npm install
+```
+
+This will install all the Node modules required by the app. Now Angular can be served locally:
+
+```bash
+$ ng serve
+```
+
+The application should be available on `localhost:4200` and can be tested in the browser.
+
+## Serving the frontend from Flask
+
+The Angular app can be also served directly by flask, as it happens in production. Then it is not required to start the client by `ng serve`. To do that, the frontend must be built and packed first, by calling the bash script in the directory `scripts`:
+
+```bash
+$ sh build_webapp.sh
+```
+
+Then, after the Flask application has been run by `$ python main.py`, the client can be used on the host and port specified in the `artushima.env` file.
