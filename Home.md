@@ -9,6 +9,7 @@ Welcome to the artushima wiki!
         * [Architecture](https://github.com/Artq99/artushima/wiki/Architecture)
     * User Documentation
         * System Admin Documentation
+            * [Application Settings](https://github.com/Artq99/artushima/wiki/Application-Settings)
 * Process Documentation
     * Plans
     * [Releases](https://github.com/Artq99/artushima/wiki/Releases)
