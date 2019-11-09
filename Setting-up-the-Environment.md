@@ -4,6 +4,12 @@ The following tools must be installed to run the project locally:
 * Python 3.6+
 * Node.js 12.13.0
 
+When Node.js and NPM has been installed, the Angular Client can be installed with:
+
+```bash
+$ npm install -g @angular/cli
+```
+
 ## First steps
 1. Make sure that the directory `logs` exists in the project directory
 2. Create and set up the file `artushima.env`
