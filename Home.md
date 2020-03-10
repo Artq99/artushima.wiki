@@ -6,7 +6,6 @@ Welcome to the artushima wiki!
 
 * Product Documentation
     * System Documentation
-        * [Architecture](https://github.com/Artq99/artushima/wiki/Architecture)
     * User Documentation
         * System Admin Documentation
             * [Application Settings](https://github.com/Artq99/artushima/wiki/Application-Settings)
@@ -17,4 +16,3 @@ Welcome to the artushima wiki!
     * Working Papers
         * [Setting up the Environment](https://github.com/Artq99/artushima/wiki/Setting-up-the-Environment)
     * Standards
-        * [Code Style Guide](https://github.com/Artq99/artushima/wiki/Code-Style-Guide)
