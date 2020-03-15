@@ -21,7 +21,7 @@ the application has been defined and implemented.
 * [#6 User authentication](https://github.com/Artq99/artushima/issues/6)
 * [#7 Roles](https://github.com/Artq99/artushima/issues/7)
 * [#8 User creation](https://github.com/Artq99/artushima/issues/8)
-* [#9 DM's list of campaigns](https://github.com/Artq99/artushima/issues/9)
+* [#9 GM's list of campaigns](https://github.com/Artq99/artushima/issues/9)
 
 Some of the core functionalities of the application have been already
 implemented in the proof of concept. The application should provide the same
