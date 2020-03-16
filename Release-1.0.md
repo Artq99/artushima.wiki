@@ -78,8 +78,7 @@ Game masters can invite other users to participate in their campaigns. When a us
 # Campaign views for the players
 
 **Related issues:**
-
-(in progress)
+* [#26 Attended Campaigns](https://github.com/Artq99/artushima/issues/26)
 
 The players can see the campaigns in which they have a character and read the
 story line of a campaign.
