@@ -37,6 +37,7 @@ various features. This mechanism provides declaration and validation of user
 roles.
 * **User creation** - the feature allowing the administrators to create new
 users.
+* **Campaign list** - game masters can view a list of their campaigns
 
 # Web-Application
 
@@ -50,7 +51,7 @@ The client of the application implemented in Angular 8.
 **Related issues:**
 * [#21 Campaign Creator for the GMs](https://github.com/Artq99/artushima/issues/21)
 
-The users with the game master privileges can create new campaigns.
+The users with the game master privileges can start new campaigns.
 
 # Story line of the campaigns
 
