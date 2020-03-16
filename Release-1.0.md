@@ -56,6 +56,7 @@ The users with the game master privileges can create new campaigns.
 
 **Related issues:**
 * [#22 Campaign page](https://github.com/Artq99/artushima/issues/22)
+* [#23 Campaign timeline](https://github.com/Artq99/artushima/issues/23)
 
 The campaign owners - the game masters - can add entries to the campaign log.
 
