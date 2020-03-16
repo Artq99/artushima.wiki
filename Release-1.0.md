@@ -68,6 +68,13 @@ The campaign owners - the game masters - can add entries to the campaign log.
 
 The implementation of the character creation has been split into several phases. In the first phase only the very basics of this process should be implemented. Users will be able to create a character with a name -- no stats or details.
 
+# Campaign invitations
+
+**Related issues:**
+* [#25 Campaign invitations](https://github.com/Artq99/artushima/issues/25)
+
+Game masters can invite other users to participate in their campaigns. When a user receives an invitation, he/she responds with a proposed character that he/she would like to use in the campaign. The game master can accept the proposal and the user becomes a player of this campaign, or he/she can decline and the invitation gets back to the player. In such case a new character can be specified. The old character can also be selected, in case it has been corrected.
+
 # Campaign views for the players
 
 **Related issues:**
