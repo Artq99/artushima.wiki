@@ -64,11 +64,9 @@ The campaign owners - the game masters - can add entries to the campaign log.
 # Characters - 1st phase
 
 **Related issues:**
+* [#24 Character creator - phase 1](https://github.com/Artq99/artushima/issues/24)
 
-(in progress)
-
-In this phase, the players can own a character - creating, modifying or deleting
-a character is not possible.
+The implementation of the character creation has been split into several phases. In the first phase only the very basics of this process should be implemented. Users will be able to create a character with a name -- no stats or details.
 
 # Campaign views for the players
 
