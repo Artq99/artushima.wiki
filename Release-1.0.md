@@ -48,8 +48,7 @@ The client of the application implemented in Angular 8.
 # Creating campaigns
 
 **Related issues:**
-
-(in progress)
+* [#21 Campaign Creator for the GMs](https://github.com/Artq99/artushima/issues/21)
 
 The users with the game master privileges can create new campaigns.
 
